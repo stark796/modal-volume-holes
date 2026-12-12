@@ -1,0 +1,139 @@
+diff --git a/CHANGELOG_DEV.md b/CHANGELOG_DEV.md
+index 979353c0..b33d827d 100644
+--- a/CHANGELOG_DEV.md
++++ b/CHANGELOG_DEV.md
+@@ -19,6 +19,7 @@ Draft releases notes should be added as part of the PR introducing the change. D
+ - `Sandbox.mount_image()`, `Sandbox.unmount_image()`, and `Sandbox.snapshot_directory()` accept drive-letter paths such as `C:\data` and `E:`.
+ - Fixed `modal.Retries(max_delay=...)` not capping the delay between retries that the client schedules, such as retries of `.map()` inputs. Delays could previously grow past `max_delay` with each retry.
+ - Added `Sandbox.status()`, which returns a `modal.types.SandboxStatus` snapshot of the Sandbox's lifecycle: its state (`SandboxState`), why it terminated (`SandboxTerminationReason`), its exit code, and the `is_running` and `terminated_with_error` predicates. It also works on a detached Sandbox.
++- Fixed `modal volume get`, `Volume.read_file()` and `Volume.read_file_into_fileobj()` silently replacing part of a file with zeros when a block download ended early. The block is now retried, and the download fails if the block never arrives in full.
+ - Fixed `modal volume get` writing every file to a single local path when downloading a directory to a `LOCAL_DESTINATION` that does not exist. The destination is now created as a directory holding the remote directory's contents, so `modal volume get vol outputs results` produces `results/a.txt`, `results/b.txt`, and so on (an empty remote directory produces an empty `results/`). Downloading into an existing directory is unchanged and places the remote directory inside it, at `results/outputs/...`, so running the same command a second time nests the download rather than replacing the first one.
+   - A remote directory is always downloaded as a directory, even when it contains a single file: `modal volume get vol outputs model.bin`, where `outputs` holds only `model.bin`, now creates `model.bin/model.bin` rather than a file. To download a single file, pass its path, e.g. `modal volume get vol outputs/model.bin model.bin`.
+   - A Volume file or directory name that becomes part of the local path must now be a valid local file name; otherwise the download fails with a usage error rather than writing outside of `LOCAL_DESTINATION` or to a different file than the one named. On Windows this rejects names containing reserved characters such as `\` or `:`, device names such as `NUL` or `aux.py`, and names ending in a space or period. A `REMOTE_PATH` containing `..` is rejected for the same reason.
+diff --git a/py/modal/volume.py b/py/modal/volume.py
+index dc343773..a5f29c9a 100644
+--- a/py/modal/volume.py
++++ b/py/modal/volume.py
+@@ -195,8 +195,11 @@ class _BlockDigestVerifier:
+         if self._hasher is not None:
+             self._hasher.update(chunk)
+ 
+-    def finish(self) -> None:
++    def finish(self, num_missing: int = 0) -> None:
+         if self._sha256 is None or self._hasher is None:
++            if num_missing:
++                # Without a digest, nothing shows that the missing bytes were zeros.
++                raise ExecutionError(f"Block response ended {num_missing} bytes early")
+             return
+         actual = self._hasher.digest()
+         if actual != self._sha256:
+@@ -206,9 +209,10 @@ class _BlockDigestVerifier:
+ async def _read_block_body(response, expected_len: int) -> bytes:
+     """Read a block response body, verifying any digest it advertises.
+ 
+-    The body may be shorter than `expected_len` (trailing zero bytes are left out),
+-    but never longer: the read is abandoned as soon as it passes that budget, so a
+-    response can never make the client buffer an unbounded amount of data.
++    The body may be shorter than `expected_len` if a digest shows that it is complete
++    (trailing zero bytes are left out), but never longer: the read is abandoned as soon
++    as it passes that budget, so a response can never make the client buffer an
++    unbounded amount of data.
+     """
+     verifier = _BlockDigestVerifier(_parse_repr_digest(response.headers.get("Repr-Digest")))
+     chunks: list[bytes] = []
+@@ -219,7 +223,7 @@ async def _read_block_body(response, expected_len: int) -> bytes:
+             raise ExecutionError(f"Block response is longer than the expected {expected_len} bytes")
+         verifier.update(chunk)
+         chunks.append(chunk)
+-    verifier.finish()
++    verifier.finish(num_missing=expected_len - num_bytes_read)
+     return b"".join(chunks)
+ 
+ 
+@@ -1123,6 +1127,8 @@ class _Volume(_Object, type_prefixes=("vo",)):
+ 
+                         num_bytes_written += len(chunk)
+ 
++                    verifier.finish(num_missing=expected_len - num_bytes_written)
++
+                     # Trailing zero bytes may be omitted from the body; restore them.
+                     while num_bytes_written < expected_len:
+                         padding = b"\0" * min(expected_len - num_bytes_written, 1024 * 1024)
+@@ -1132,8 +1138,6 @@ class _Volume(_Object, type_prefixes=("vo",)):
+                         num_bytes_written += n
+                         report_progress(num_bytes_written)
+ 
+-                    verifier.finish()
+-
+                 return num_bytes_written
+ 
+             return await attempt()
+diff --git a/py/test/conftest.py b/py/test/conftest.py
+index 8f0778bd..8b770061 100644
+--- a/py/test/conftest.py
++++ b/py/test/conftest.py
+@@ -5410,6 +5410,7 @@ def blob_server_factory():
+     blocks = {}
+     files_sha2data: dict[str, dict] = {}
+     flaky_blocks_served: set[str] = set()
++    cut_blocks_served: dict[str, int] = defaultdict(int)
+ 
+     async def upload(request):
+         blob_id = request.query["blob_id"]
+@@ -5545,6 +5546,17 @@ def blob_server_factory():
+             body = b"x" * int(length)
+             wrong = base64.b64encode(hashlib.sha256(b"something else").digest()).decode()
+             return aiohttp.web.Response(body=body, headers={"Repr-Digest": f"sha-256=:{wrong}:"})
++        if version == "cut":
++            # A body of `length` copies of `byte`, without a digest. The first `num_cut` requests for
++            # `key` end normally after half of it, as chunked responses that were cut off upstream do.
++            key, byte, length, num_cut = rest
++            cut_blocks_served[key] += 1
++            body = bytes([int(byte)]) * int(length)
++            response = aiohttp.web.StreamResponse()
++            response.enable_chunked_encoding()
++            await response.prepare(request)
++            await response.write(body[: len(body) // 2] if cut_blocks_served[key] <= int(num_cut) else body)
++            return response
+         if version == "raw":
+             # A body of `length` copies of `byte`, with a matching digest, regardless of what was asked for.
+             byte, length = rest
+diff --git a/py/test/volume_test.py b/py/test/volume_test.py
+index 694ea693..a12a7750 100644
+--- a/py/test/volume_test.py
++++ b/py/test/volume_test.py
+@@ -1106,6 +1106,34 @@ async def test_volume_read_file_into_fileobj_wrong_length(monkeypatch, servicer,
+             assert len(output.getvalue()) <= 2 * BLOCK_SIZE
+ 
+ 
++@pytest.mark.asyncio
++@pytest.mark.parametrize("method", ["read_file", "read_file_into_fileobj"])
++@pytest.mark.parametrize("num_cut", [1, 99])
++async def test_volume_read_cut_block_without_digest(monkeypatch, servicer, client, method, num_cut):
++    """A short body without a digest is retried, and never passed off as one with trailing zeros left out."""
++    monkeypatch.setattr("modal._utils.async_utils.RETRY_N_ATTEMPTS_OVERRIDE", 2)
++
++    async def download(vol) -> bytes:
++        if method == "read_file":
++            return b"".join([chunk async for chunk in vol.read_file.aio("foo.bin")])
++        output = io.BytesIO()
++        await vol.read_file_into_fileobj.aio("foo.bin", output)
++        return output.getvalue()
++
++    with servicer.intercept() as ctx:
++        url = f"{servicer.blob_host}/block/test-get-request:cut"
++        urls = [f"{url}:{method}-{num_cut}-a:1:{BLOCK_SIZE}:{num_cut}", f"{url}:{method}-{num_cut}-b:2:{BLOCK_SIZE}:0"]
++        response = api_pb2.VolumeGetFile2Response(get_urls=urls, size=2 * BLOCK_SIZE, start=0, len=2 * BLOCK_SIZE)
++        ctx.add_response("VolumeGetFile2", response)
++
++        async with modal.Volume.ephemeral(client=client, version=2) as vol:
++            if num_cut == 1:
++                assert await download(vol) == b"\1" * BLOCK_SIZE + b"\2" * BLOCK_SIZE
++            else:
++                with pytest.raises(ExecutionError, match=f"ended {BLOCK_SIZE // 2} bytes early"):
++                    await download(vol)
++
++
+ @pytest.mark.asyncio
+ async def test_read_block_body_stops_at_expected_length():
+     """A body is abandoned once it passes its budget, rather than buffered in full."""

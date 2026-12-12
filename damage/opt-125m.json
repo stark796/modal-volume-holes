@@ -1,0 +1,3488 @@
+{
+ "model": "facebook/opt-125m",
+ "prompt": "The strangest thing about the ocean is",
+ "rows": [
+  {
+   "block": -1,
+   "back": 0.0,
+   "front": 0.0,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but the ocean is so cold that it's hard to see anything.\nI'm not sure if you"
+  },
+  {
+   "block": 0,
+   "back": 2.063986587524414,
+   "front": 6.3496864318847654,
+   "says": " that it's so small.\nI think it's because it's so small.",
+   "scatter_back": [
+    0.6767740249633789,
+    0.6558696746826174,
+    0.6551994323730463
+   ],
+   "scatter_front": [
+    3.25255126953125,
+    3.144346237182617,
+    3.2383068084716795
+   ],
+   "tensors": [
+    "model.decoder.embed_tokens.weight"
+   ]
+  },
+  {
+   "block": 1,
+   "back": 0.37909049987792987,
+   "front": 0.5729728698730465,
+   "says": " that it's not even a real thing.\nIt's a real thing.",
+   "scatter_back": [
+    0.1198814392089842,
+    0.12009315490722638,
+    0.11446933746337873
+   ],
+   "scatter_front": [
+    0.16689109802246094,
+    0.16265068054199183,
+    0.18505287170410156
+   ],
+   "tensors": [
+    "model.decoder.embed_tokens.weight"
+   ]
+  },
+  {
+   "block": 2,
+   "back": 0.24104156494140616,
+   "front": 0.25060501098632804,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but the ocean is so cold that it's hard to see anything.\nI'm not sure if you",
+   "scatter_back": [
+    0.0771799087524414,
+    0.07775726318359366,
+    0.0730276107788086
+   ],
+   "scatter_front": [
+    0.0859552383422848,
+    0.08110542297363255,
+    0.08322334289550781
+   ],
+   "tensors": [
+    "model.decoder.embed_tokens.weight"
+   ]
+  },
+  {
+   "block": 3,
+   "back": 0.16456260681152335,
+   "front": 0.1798240661621091,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but the ocean is so cold that it's hard to see anything.\nI'm not sure if you",
+   "scatter_back": [
+    0.04409427642822239,
+    0.04487800598144531,
+    0.043271446228027255
+   ],
+   "scatter_front": [
+    0.04931221008300746,
+    0.04967079162597621,
+    0.04672985076904279
+   ],
+   "tensors": [
+    "model.decoder.embed_tokens.weight"
+   ]
+  },
+  {
+   "block": 4,
+   "back": 0.08471641540527308,
+   "front": 0.12535800933837882,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but the ocean is so cold that it's hard to see anything.\nI'm not sure if you",
+   "scatter_back": [
+    0.02265281677246067,
+    0.02724304199218741,
+    0.02305526733398411
+   ],
+   "scatter_front": [
+    0.037989044189453036,
+    0.032595825195312234,
+    0.03724937438964826
+   ],
+   "tensors": [
+    "model.decoder.embed_tokens.weight"
+   ]
+  },
+  {
+   "block": 5,
+   "back": 0.11116352081298819,
+   "front": 0.12228889465332005,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but the ocean is so cold that it's hard to see anything.\nI'm not sure if you",
+   "scatter_back": [
+    0.03482933044433567,
+    0.03248367309570277,
+    0.03480033874511701
+   ],
+   "scatter_front": [
+    0.031557464599609286,
+    0.03151626586914036,
+    0.036136627197265625
+   ],
+   "tensors": [
+    "model.decoder.embed_tokens.weight"
+   ]
+  },
+  {
+   "block": 6,
+   "back": 0.09394035339355433,
+   "front": 0.07066154479980469,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but the ocean is so cold that it's hard to see anything.\nI'm not sure if you",
+   "scatter_back": [
+    0.028520584106445312,
+    0.028825378417968395,
+    0.0231500625610348
+   ],
+   "scatter_front": [
+    0.017880058288573863,
+    0.020706367492675515,
+    0.01783390045165989
+   ],
+   "tensors": [
+    "model.decoder.embed_tokens.weight"
+   ]
+  },
+  {
+   "block": 7,
+   "back": 0.07673110961914054,
+   "front": 0.07440319061279288,
+   "says": " that it's so cold.\nI'm not sure if you're being serious or not, but the ocean is so cold that it's hard to see anything.\nI'm not sure if you",
+   "scatter_back": [
+    0.02027530670165989,
+    0.018077278137206942,
+    0.019600296020507724
+   ],
+   "scatter_front": [
+    0.02175197601318324,
+    0.018742370605468572,
+    0.02346096038818324
+   ],
+   "tensors": [
+    "model.decoder.embed_tokens.weight"
+   ]
+  },
+  {
+   "block": 8,
+   "back": 0.1092266082763671,
+   "front": 0.07931232452392578,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but the ocean is so cold that it's hard to see anything.\nI'm not sure if you",
+   "scatter_back": [
+    0.026519393920898082,
+    0.029553604125976296,
+    0.027821350097656072
+   ],
+   "scatter_front": [
+    0.01958580017089817,
+    0.019328498840331942,
+    0.01827030181884748
+   ],
+   "tensors": [
+    "model.decoder.embed_tokens.weight"
+   ]
+  },
+  {
+   "block": 9,
+   "back": 7.123988914489747,
+   "front": 0.06100139617919931,
+   "says": "<s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s><s>",
+   "scatter_back": [
+    2.3545104980468747,
+    2.7888563156127932,
+    2.368942642211914
+   ],
+   "scatter_front": [
+    0.01251983642578125,
+    0.011960792541503729,
+    0.009014129638671875
+   ],
+   "tensors": [
+    "model.decoder.embed_tokens.weight",
+    "model.decoder.final_layer_norm.bias",
+    "model.decoder.final_layer_norm.weight",
+    "model.decoder.layers.0.fc1.bias",
+    "model.decoder.layers.0.fc1.weight"
+   ]
+  },
+  {
+   "block": 10,
+   "back": 0.6959032058715815,
+   "front": 0.27913494110107395,
+   "says": " that it's a place in the ocean.\n\n\nThe ocean is the ocean is the ocean is the ocean is the ocean is the ocean is the ocean is the ocean is the ocean is the",
+   "scatter_back": [
+    1.0451396942138667,
+    0.4164051055908198,
+    1.2787496566772463
+   ],
+   "scatter_front": [
+    0.06427631378173793,
+    0.07736186981201154,
+    0.07827606201171866
+   ],
+   "tensors": [
+    "model.decoder.layers.0.fc2.weight",
+    "model.decoder.layers.0.final_layer_norm.bias",
+    "model.decoder.layers.0.final_layer_norm.weight",
+    "model.decoder.layers.0.self_attn.k_proj.bias",
+    "model.decoder.layers.0.self_attn.k_proj.weight",
+    "model.decoder.layers.0.self_attn.out_proj.bias",
+    "model.decoder.layers.0.self_attn.out_proj.weight",
+    "model.decoder.layers.0.self_attn.q_proj.bias",
+    "model.decoder.layers.0.self_attn.q_proj.weight"
+   ]
+  },
+  {
+   "block": 11,
+   "back": 0.08372840881347665,
+   "front": 1.867442512512207,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but the ocean is so cold that it's not even a real thing.\nI'm not sure if",
+   "scatter_back": [
+    0.38479957580566415,
+    0.21324920654296875,
+    1.9034202575683596
+   ],
+   "scatter_front": [
+    1.701996803283691,
+    0.8740268707275392,
+    0.9835609436035155
+   ],
+   "tensors": [
+    "model.decoder.layers.1.fc1.weight",
+    "model.decoder.layers.1.fc2.bias",
+    "model.decoder.layers.1.fc2.weight"
+   ]
+  },
+  {
+   "block": 12,
+   "back": 0.03482646942138645,
+   "front": 0.4580934524536131,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but the ocean is so cold that it's almost impossible to see anything.\nI'm not being sarcastic",
+   "scatter_back": [
+    0.031061172485351562,
+    0.025168037414550426,
+    0.03171939849853489
+   ],
+   "scatter_front": [
+    0.1971172332763671,
+    0.38271331787109375,
+    0.1145172119140625
+   ],
+   "tensors": [
+    "model.decoder.layers.1.self_attn.k_proj.weight",
+    "model.decoder.layers.1.self_attn.out_proj.bias",
+    "model.decoder.layers.1.self_attn.out_proj.weight",
+    "model.decoder.layers.1.self_attn.q_proj.bias",
+    "model.decoder.layers.1.self_attn.q_proj.weight",
+    "model.decoder.layers.1.self_attn.v_proj.bias",
+    "model.decoder.layers.1.self_attn.v_proj.weight",
+    "model.decoder.layers.1.self_attn_layer_norm.bias",
+    "model.decoder.layers.1.self_attn_layer_norm.weight",
+    "model.decoder.layers.10.fc1.bias",
+    "model.decoder.layers.10.fc1.weight"
+   ]
+  },
+  {
+   "block": 13,
+   "back": 0.08876781463623029,
+   "front": 0.1196567535400388,
+   "says": " that it's not a very deep ocean.\nIt's a very deep ocean.  It's not a very deep ocean.  It's a very deep ocean.  It's not a very",
+   "scatter_back": [
+    0.043696594238280984,
+    0.04917144775390625,
+    0.0450939178466796
+   ],
+   "scatter_front": [
+    0.07069606781005833,
+    0.06700363159179679,
+    0.06951675415039027
+   ],
+   "tensors": [
+    "model.decoder.layers.10.fc1.weight",
+    "model.decoder.layers.10.fc2.bias",
+    "model.decoder.layers.10.fc2.weight"
+   ]
+  },
+  {
+   "block": 14,
+   "back": 0.256465148925781,
+   "front": 0.15422534942626953,
+   "says": " that it's not even close to being a real ocean.\nIt's not even close to being a real ocean.  It's just a giant ocean.  It's not even close to being",
+   "scatter_back": [
+    0.1727024078369137,
+    0.1498659133911131,
+    0.1985797882080078
+   ],
+   "scatter_front": [
+    0.1324371337890624,
+    0.16325244903564418,
+    0.15123767852783176
+   ],
+   "tensors": [
+    "model.decoder.layers.10.self_attn.q_proj.weight",
+    "model.decoder.layers.10.self_attn.v_proj.bias",
+    "model.decoder.layers.10.self_attn.v_proj.weight",
+    "model.decoder.layers.10.self_attn_layer_norm.bias",
+    "model.decoder.layers.10.self_attn_layer_norm.weight",
+    "model.decoder.layers.11.fc1.bias",
+    "model.decoder.layers.11.fc1.weight"
+   ]
+  },
+  {
+   "block": 15,
+   "back": 0.29851760864257804,
+   "front": 0.1637708663940427,
+   "says": " that it's not even a sea. It's a sea of sea.\nIt's a sea of sea of sea of sea of sea of sea of sea of sea of sea of sea of sea",
+   "scatter_back": [
+    0.18938369750976536,
+    0.19735145568847656,
+    0.20203285217285138
+   ],
+   "scatter_front": [
+    0.10648441314697266,
+    0.10695667266845676,
+    0.1093435287475586
+   ],
+   "tensors": [
+    "model.decoder.layers.11.fc2.weight",
+    "model.decoder.layers.11.final_layer_norm.bias",
+    "model.decoder.layers.11.final_layer_norm.weight",
+    "model.decoder.layers.11.self_attn.k_proj.bias",
+    "model.decoder.layers.11.self_attn.k_proj.weight",
+    "model.decoder.layers.11.self_attn.out_proj.bias",
+    "model.decoder.layers.11.self_attn.out_proj.weight"
+   ]
+  },
+  {
+   "block": 16,
+   "back": 0.07584629058837855,
+   "front": 0.0852838516235348,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but the ocean is so cold that it's hard to see anything.\nI'm not being sarcastic.",
+   "scatter_back": [
+    3.05543212890625,
+    3.8861766815185543,
+    3.3351799011230465
+   ],
+   "scatter_front": [
+    3.60108413696289,
+    2.040094566345215,
+    2.74539737701416
+   ],
+   "tensors": [
+    "model.decoder.layers.2.fc1.weight",
+    "model.decoder.layers.2.fc2.bias",
+    "model.decoder.layers.2.fc2.weight"
+   ]
+  },
+  {
+   "block": 17,
+   "back": 0.017343139648437145,
+   "front": 0.10840415954589844,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but the ocean is so cold that it's hard to see anything.\nI'm not sure if you",
+   "scatter_back": [
+    0.03852615356445277,
+    0.033908081054687234,
+    0.04597663879394531
+   ],
+   "scatter_front": [
+    2.678199195861816,
+    0.08314094543456996,
+    0.09314975738525355
+   ],
+   "tensors": [
+    "model.decoder.layers.2.self_attn.k_proj.weight",
+    "model.decoder.layers.2.self_attn.out_proj.bias",
+    "model.decoder.layers.2.self_attn.out_proj.weight",
+    "model.decoder.layers.2.self_attn.q_proj.bias",
+    "model.decoder.layers.2.self_attn.q_proj.weight",
+    "model.decoder.layers.2.self_attn.v_proj.bias",
+    "model.decoder.layers.2.self_attn.v_proj.weight"
+   ]
+  },
+  {
+   "block": 18,
+   "back": 0.04260978698730433,
+   "front": 0.08705902099609375,
+   "says": " that it's so cold.\nI think it's because it's so cold.",
+   "scatter_back": [
+    0.03392925262451163,
+    0.04674873352050746,
+    0.02088985443115199
+   ],
+   "scatter_front": [
+    1.5204595565795893,
+    0.13715591430664054,
+    0.44288616180419904
+   ],
+   "tensors": [
+    "model.decoder.layers.3.fc1.weight",
+    "model.decoder.layers.3.fc2.bias",
+    "model.decoder.layers.3.fc2.weight"
+   ]
+  },
+  {
+   "block": 19,
+   "back": 0.09123096466064418,
+   "front": 0.07334098815917933,
+   "says": " that it's not a big thing.\nI'm not sure if you're being sarcastic or not, but the ocean is a big thing.\nI'm not being sarcastic, but I'm not",
+   "scatter_back": [
+    0.06742019653320286,
+    0.09710979461669922,
+    0.0703277587890625
+   ],
+   "scatter_front": [
+    1.0054319381713865,
+    0.07852497100830069,
+    0.9552236557006832
+   ],
+   "tensors": [
+    "model.decoder.layers.3.self_attn.q_proj.weight",
+    "model.decoder.layers.3.self_attn.v_proj.bias",
+    "model.decoder.layers.3.self_attn.v_proj.weight",
+    "model.decoder.layers.3.self_attn_layer_norm.bias",
+    "model.decoder.layers.3.self_attn_layer_norm.weight",
+    "model.decoder.layers.4.fc1.bias",
+    "model.decoder.layers.4.fc1.weight"
+   ]
+  },
+  {
+   "block": 20,
+   "back": 0.24052581787109384,
+   "front": 0.05495395660400382,
+   "says": " that it's a very small amount of water.                              ",
+   "scatter_back": [
+    0.21192092895507786,
+    0.1069919586181638,
+    0.1339069366455079
+   ],
+   "scatter_front": [
+    0.06538829803466806,
+    0.053749465942382724,
+    0.0514568328857421
+   ],
+   "tensors": [
+    "model.decoder.layers.4.fc2.weight",
+    "model.decoder.layers.4.final_layer_norm.bias",
+    "model.decoder.layers.4.final_layer_norm.weight",
+    "model.decoder.layers.4.self_attn.k_proj.bias",
+    "model.decoder.layers.4.self_attn.k_proj.weight",
+    "model.decoder.layers.4.self_attn.out_proj.bias",
+    "model.decoder.layers.4.self_attn.out_proj.weight"
+   ]
+  },
+  {
+   "block": 21,
+   "back": 0.08469524383544913,
+   "front": 0.050491523742675515,
+   "says": " that it's so cold.\nI'm not sure if it's the ocean or the ocean, but I'm sure it's the ocean.\nI'm not sure if it's the ocean or",
+   "scatter_back": [
+    0.07860126495361319,
+    0.06713714599609366,
+    0.0897809982299802
+   ],
+   "scatter_front": [
+    0.053364372253417613,
+    0.04635200500488246,
+    0.04656333923339817
+   ],
+   "tensors": [
+    "model.decoder.layers.5.fc1.weight",
+    "model.decoder.layers.5.fc2.bias",
+    "model.decoder.layers.5.fc2.weight"
+   ]
+  },
+  {
+   "block": 22,
+   "back": 0.10691127777099574,
+   "front": 0.07448692321777317,
+   "says": " that it's not a big ocean.\nIt's a big ocean.\nIt's a big ocean.\nIt's a big ocean.\nIt's a big ocean.\nIt's a",
+   "scatter_back": [
+    0.11920452117919922,
+    0.10474262237548793,
+    0.20457439422607404
+   ],
+   "scatter_front": [
+    0.03102226257324192,
+    0.033434295654296786,
+    0.03295383453369105
+   ],
+   "tensors": [
+    "model.decoder.layers.5.fc2.weight",
+    "model.decoder.layers.5.final_layer_norm.bias",
+    "model.decoder.layers.5.final_layer_norm.weight",
+    "model.decoder.layers.5.self_attn.k_proj.bias",
+    "model.decoder.layers.5.self_attn.k_proj.weight",
+    "model.decoder.layers.5.self_attn.out_proj.bias",
+    "model.decoder.layers.5.self_attn.out_proj.weight",
+    "model.decoder.layers.5.self_attn.q_proj.bias",
+    "model.decoder.layers.5.self_attn.q_proj.weight",
+    "model.decoder.layers.5.self_attn.v_proj.bias",
+    "model.decoder.layers.5.self_attn.v_proj.weight"
+   ]
+  },
+  {
+   "block": 23,
+   "back": 0.05305747985839826,
+   "front": 0.1141603469848631,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but I'm not sure if you're being serious.\nI'm not being sarcastic. I'm just",
+   "scatter_back": [
+    0.03632888793945277,
+    0.036343955993652255,
+    0.03282108306884757
+   ],
+   "scatter_front": [
+    0.10168495178222647,
+    0.10822601318359348,
+    0.1568525314331053
+   ],
+   "tensors": [
+    "model.decoder.layers.6.fc1.weight",
+    "model.decoder.layers.6.fc2.bias",
+    "model.decoder.layers.6.fc2.weight"
+   ]
+  },
+  {
+   "block": 24,
+   "back": 0.10753211975097621,
+   "front": 0.12873172760009766,
+   "says": " the fact that it's so deep.\nI think it's because it's so deep.\nI think it's because it's so deep.\nI think it's because it's so deep",
+   "scatter_back": [
+    0.09194107055664036,
+    0.08926277160644513,
+    0.09361248016357404
+   ],
+   "scatter_front": [
+    0.11409778594970676,
+    0.14385414123535156,
+    0.15177078247070286
+   ],
+   "tensors": [
+    "model.decoder.layers.6.self_attn.out_proj.weight",
+    "model.decoder.layers.6.self_attn.q_proj.bias",
+    "model.decoder.layers.6.self_attn.q_proj.weight",
+    "model.decoder.layers.6.self_attn.v_proj.bias",
+    "model.decoder.layers.6.self_attn.v_proj.weight",
+    "model.decoder.layers.6.self_attn_layer_norm.bias",
+    "model.decoder.layers.6.self_attn_layer_norm.weight",
+    "model.decoder.layers.7.fc1.bias",
+    "model.decoder.layers.7.fc1.weight"
+   ]
+  },
+  {
+   "block": 25,
+   "back": 0.19506378173828098,
+   "front": 0.050125503540038974,
+   "says": " that it's not just the ocean, it's the ocean.\n\nThe strangest thing about the ocean is that it's not just the ocean, it's the ocean.\n\nThe strang",
+   "scatter_back": [
+    0.12081394195556605,
+    0.1084331512451171,
+    0.08950233459472656
+   ],
+   "scatter_front": [
+    0.049437332153320135,
+    0.04594764709472621,
+    0.04791202545166007
+   ],
+   "tensors": [
+    "model.decoder.layers.7.fc2.weight",
+    "model.decoder.layers.7.final_layer_norm.bias",
+    "model.decoder.layers.7.final_layer_norm.weight",
+    "model.decoder.layers.7.self_attn.k_proj.bias",
+    "model.decoder.layers.7.self_attn.k_proj.weight"
+   ]
+  },
+  {
+   "block": 26,
+   "back": 0.09589939117431623,
+   "front": 0.036212158203124734,
+   "says": " that it's not even a big ocean.\nIt's a big ocean.",
+   "scatter_back": [
+    0.07400817871093723,
+    0.06799278259277308,
+    0.0689323425292967
+   ],
+   "scatter_front": [
+    0.04461727142333949,
+    0.05067710876464826,
+    0.048985671997070046
+   ],
+   "tensors": [
+    "model.decoder.layers.8.fc1.weight"
+   ]
+  },
+  {
+   "block": 27,
+   "back": 0.11429462432861293,
+   "front": 0.06711788177490208,
+   "says": " that it's not a big deal.\nI'm not sure what you mean by \"the strangest thing about the ocean\".\nThe ocean is a big deal.\nI'm not sure what",
+   "scatter_back": [
+    0.1519096374511717,
+    0.12081890106201154,
+    0.11030960083007812
+   ],
+   "scatter_front": [
+    0.032657432556152166,
+    0.040143203735351296,
+    0.03784122467041007
+   ],
+   "tensors": [
+    "model.decoder.layers.8.fc2.weight",
+    "model.decoder.layers.8.final_layer_norm.bias",
+    "model.decoder.layers.8.final_layer_norm.weight",
+    "model.decoder.layers.8.self_attn.k_proj.bias",
+    "model.decoder.layers.8.self_attn.k_proj.weight",
+    "model.decoder.layers.8.self_attn.out_proj.bias",
+    "model.decoder.layers.8.self_attn.out_proj.weight",
+    "model.decoder.layers.8.self_attn.q_proj.bias",
+    "model.decoder.layers.8.self_attn.q_proj.weight"
+   ]
+  },
+  {
+   "block": 28,
+   "back": 0.07139606475830051,
+   "front": 0.12532520294189453,
+   "says": " that it's so cold.\nI'm not sure if you're being sarcastic or not, but the ocean is so cold that it's almost impossible to see the ocean.\nI'm not being",
+   "scatter_back": [
+    0.04305534362792951,
+    0.04565620422363281,
+    0.046469688415527344
+   ],
+   "scatter_front": [
+    0.10792064666748047,
+    0.10719985961914036,
+    0.11546192169189418
+   ],
+   "tensors": [
+    "model.decoder.layers.9.fc1.weight",
+    "model.decoder.layers.9.fc2.bias",
+    "model.decoder.layers.9.fc2.weight"
+   ]
+  },
+  {
+   "block": 29,
+   "back": 0.035313796997070046,
+   "front": 0.20745201110839817,
+   "says": " that it's not a big ocean.\nI'm not sure if you're being sarcastic or not, but I'm pretty sure it's not a big ocean.\nI'm not sure if you",
+   "scatter_back": [
+    0.04249553680419904,
+    0.0440656661987302,
+    0.041584014892578125
+   ],
+   "scatter_front": [
+    0.14644069671630833,
+    0.11498279571533176,
+    0.1048330307006835
+   ],
+   "tensors": [
+    "model.decoder.layers.9.self_attn.k_proj.weight",
+    "model.decoder.layers.9.self_attn.out_proj.bias",
+    "model.decoder.layers.9.self_attn.out_proj.weight",
+    "model.decoder.layers.9.self_attn.q_proj.bias",
+    "model.decoder.layers.9.self_attn.q_proj.weight",
+    "model.decoder.layers.9.self_attn.v_proj.bias",
+    "model.decoder.layers.9.self_attn.v_proj.weight",
+    "model.decoder.layers.9.self_attn_layer_norm.bias",
+    "model.decoder.layers.9.self_attn_layer_norm.weight"
+   ]
+  }
+ ],
+ "weights": [
+  {
+   "tensor": "model.decoder.layers.8.self_attn_layer_norm.weight",
+   "index": 422,
+   "value": 0.97705078125,
+   "offset": 236324532,
+   "cost": 0.10467414855957013
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn_layer_norm.weight",
+   "index": 706,
+   "value": 0.99072265625,
+   "offset": 236325100,
+   "cost": 0.07603721618652326
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn_layer_norm.weight",
+   "index": 422,
+   "value": 0.97802734375,
+   "offset": 250500276,
+   "cost": 0.07225914001464862
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn_layer_norm.weight",
+   "index": 706,
+   "value": 0.87109375,
+   "offset": 179622124,
+   "cost": 0.05317955017089826
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc1.weight",
+   "index": 1951426,
+   "value": -0.047943115234375,
+   "offset": 98476780,
+   "cost": 0.04590034484863281
+  },
+  {
+   "tensor": "model.decoder.embed_positions.weight",
+   "index": 3507,
+   "value": 0.38330078125,
+   "offset": 29390,
+   "cost": 0.030606842041015714
+  },
+  {
+   "tensor": "model.decoder.embed_positions.weight",
+   "index": 5043,
+   "value": 0.367431640625,
+   "offset": 32462,
+   "cost": 0.03043518066406259
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc1.weight",
+   "index": 978370,
+   "value": -0.11322021484375,
+   "offset": 139057900,
+   "cost": 0.010727310180663974
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc1.weight",
+   "index": 2250946,
+   "value": -0.04193115234375,
+   "offset": 141603052,
+   "cost": 0.007554626464843839
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.v_proj.bias",
+   "index": 16,
+   "value": -0.1419677734375,
+   "offset": 93383560,
+   "cost": 0.00658149719238299
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc1.weight",
+   "index": 1908654,
+   "value": 0.382080078125,
+   "offset": 98391236,
+   "cost": 0.006466293334960849
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc1.weight",
+   "index": 49858,
+   "value": 0.08013916015625,
+   "offset": 151376620,
+   "cost": 0.00621795654296875
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.v_proj.bias",
+   "index": 468,
+   "value": 0.15185546875,
+   "offset": 93384464,
+   "cost": 0.005693817138671786
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc1.weight",
+   "index": 49574,
+   "value": 0.1729736328125,
+   "offset": 151376052,
+   "cost": 0.00503044128417951
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn_layer_norm.bias",
+   "index": 706,
+   "value": 0.4609375,
+   "offset": 122917612,
+   "cost": 0.004917907714843572
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc1.weight",
+   "index": 1349030,
+   "value": -0.1396484375,
+   "offset": 125623476,
+   "cost": 0.0045413970947265625
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn_layer_norm.bias",
+   "index": 119,
+   "value": -0.25,
+   "offset": 236322390,
+   "cost": 0.0042877197265625
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn_layer_norm.bias",
+   "index": 422,
+   "value": 0.58935546875,
+   "offset": 165444276,
+   "cost": 0.003899765014648615
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc1.weight",
+   "index": 1276174,
+   "value": 0.41259765625,
+   "offset": 97126276,
+   "cost": 0.003767395019531161
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.v_proj.weight",
+   "index": 12308,
+   "value": -0.1865234375,
+   "offset": 93409680,
+   "cost": 0.003493118286132635
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn_layer_norm.bias",
+   "index": 706,
+   "value": 0.253173828125,
+   "offset": 236323564,
+   "cost": 0.003467559814453125
+  },
+  {
+   "tensor": "model.decoder.embed_positions.weight",
+   "index": 1537,
+   "value": -0.646484375,
+   "offset": 25450,
+   "cost": 0.0031848907470704013
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.k_proj.weight",
+   "index": 508838,
+   "value": -0.05767822265625,
+   "offset": 232616628,
+   "cost": 0.0030815124511720526
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.q_proj.weight",
+   "index": 497602,
+   "value": -0.22705078125,
+   "offset": 234956524,
+   "cost": 0.0030101776123045987
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn_layer_norm.bias",
+   "index": 355,
+   "value": 0.2291259765625,
+   "offset": 94565422,
+   "cost": 0.002890014648437411
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.q_proj.weight",
+   "index": 512962,
+   "value": 0.218505859375,
+   "offset": 234987244,
+   "cost": 0.002867126464843661
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.q_proj.weight",
+   "index": 516034,
+   "value": 0.190185546875,
+   "offset": 234993388,
+   "cost": 0.002641296386718839
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.v_proj.weight",
+   "index": 281026,
+   "value": -0.1732177734375,
+   "offset": 93947116,
+   "cost": 0.00244903564453125
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc2.weight",
+   "index": 304871,
+   "value": 0.29345703125,
+   "offset": 85728054,
+   "cost": 0.0022983551025390625
+  },
+  {
+   "tensor": "model.decoder.layers.6.fc1.weight",
+   "index": 2174914,
+   "value": 0.05987548828125,
+   "offset": 198153964,
+   "cost": 0.0021965026855470526
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.q_proj.weight",
+   "index": 573870,
+   "value": -0.36474609375,
+   "offset": 220933316,
+   "cost": 0.0021369934082029474
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.q_proj.weight",
+   "index": 161399,
+   "value": 0.377685546875,
+   "offset": 191756886,
+   "cost": 0.0020668029785158026
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.q_proj.weight",
+   "index": 24750,
+   "value": -0.442626953125,
+   "offset": 163132100,
+   "cost": 0.002017974853515625
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.q_proj.weight",
+   "index": 175991,
+   "value": 0.36279296875,
+   "offset": 191786070,
+   "cost": 0.002010345458984375
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn_layer_norm.bias",
+   "index": 588,
+   "value": 0.417724609375,
+   "offset": 108741632,
+   "cost": 0.0019714355468751776
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.q_proj.weight",
+   "index": 92279,
+   "value": 0.436767578125,
+   "offset": 205794390,
+   "cost": 0.0019214630126951349
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.k_proj.weight",
+   "index": 30478,
+   "value": -0.431396484375,
+   "offset": 160781188,
+   "cost": 0.0019107818603516513
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.k_proj.weight",
+   "index": 35854,
+   "value": 0.43212890625,
+   "offset": 160791940,
+   "cost": 0.0018871307373045099
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.k_proj.weight",
+   "index": 575351,
+   "value": -0.40869140625,
+   "offset": 176046678,
+   "cost": 0.0018535614013672763
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.q_proj.weight",
+   "index": 167543,
+   "value": 0.344970703125,
+   "offset": 191769174,
+   "cost": 0.0018524169921874112
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.k_proj.weight",
+   "index": 363383,
+   "value": 0.459716796875,
+   "offset": 189798486,
+   "cost": 0.0017555236816404474
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.q_proj.weight",
+   "index": 560759,
+   "value": -0.377685546875,
+   "offset": 220907094,
+   "cost": 0.0016891479492189276
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc1.weight",
+   "index": 407746,
+   "value": -0.038726806640625,
+   "offset": 152092396,
+   "cost": 0.0016731262207030362
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc2.bias",
+   "index": 706,
+   "value": 0.27490234375,
+   "offset": 85118188,
+   "cost": 0.0016712188720702237
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.q_proj.weight",
+   "index": 35502,
+   "value": 0.486083984375,
+   "offset": 163153604,
+   "cost": 0.0016651153564453125
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc2.weight",
+   "index": 1025457,
+   "value": 0.5166015625,
+   "offset": 87169226,
+   "cost": 0.0016464233398436612
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.q_proj.weight",
+   "index": 382583,
+   "value": 0.505859375,
+   "offset": 220550742,
+   "cost": 0.0016258239746091974
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc2.weight",
+   "index": 2170750,
+   "value": 0.27294921875,
+   "offset": 146162788,
+   "cost": 0.0016056060791016513
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.k_proj.weight",
+   "index": 553382,
+   "value": -0.059539794921875,
+   "offset": 218529972,
+   "cost": 0.0015197753906250888
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.q_proj.weight",
+   "index": 30126,
+   "value": -0.48388671875,
+   "offset": 163142852,
+   "cost": 0.0014942169189451349
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.k_proj.weight",
+   "index": 545399,
+   "value": 0.38134765625,
+   "offset": 175986774,
+   "cost": 0.0014682769775391513
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc1.weight",
+   "index": 107942,
+   "value": -0.1878662109375,
+   "offset": 94789812,
+   "cost": 0.0014678955078126776
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc1.weight",
+   "index": 1893058,
+   "value": -0.0755615234375,
+   "offset": 169238764,
+   "cost": 0.0014583587646486151
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.k_proj.weight",
+   "index": 325390,
+   "value": -0.4609375,
+   "offset": 175546756,
+   "cost": 0.0014274597167966974
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.k_proj.weight",
+   "index": 475046,
+   "value": -0.08184814453125,
+   "offset": 218373300,
+   "cost": 0.001422882080078125
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.q_proj.weight",
+   "index": 516215,
+   "value": 0.416748046875,
+   "offset": 149939286,
+   "cost": 0.0014064788818357599
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.v_proj.weight",
+   "index": 249254,
+   "value": 0.00579071044921875,
+   "offset": 221465268,
+   "cost": 0.0013969421386716974
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.k_proj.weight",
+   "index": 463526,
+   "value": -0.0848388671875,
+   "offset": 218350260,
+   "cost": 0.0013900756835938388
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.v_proj.weight",
+   "index": 252610,
+   "value": 0.07720947265625,
+   "offset": 249823468,
+   "cost": 0.0013671875000000888
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.k_proj.weight",
+   "index": 297742,
+   "value": 0.5048828125,
+   "offset": 175491460,
+   "cost": 0.0013252258300782138
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.k_proj.weight",
+   "index": 360311,
+   "value": -0.436767578125,
+   "offset": 189792342,
+   "cost": 0.0013191223144533026
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.v_proj.weight",
+   "index": 58894,
+   "value": -0.0860595703125,
+   "offset": 221084548,
+   "cost": 0.0012916564941405362
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.q_proj.weight",
+   "index": 533879,
+   "value": -0.400634765625,
+   "offset": 149974614,
+   "cost": 0.0012825012207029474
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.k_proj.weight",
+   "index": 58790,
+   "value": 0.07781982421875,
+   "offset": 203365044,
+   "cost": 0.0011989593505861151
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.q_proj.weight",
+   "index": 155310,
+   "value": -0.40771484375,
+   "offset": 248447684,
+   "cost": 0.0011844635009765625
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc1.weight",
+   "index": 374722,
+   "value": 0.034759521484375,
+   "offset": 137850604,
+   "cost": 0.0011516571044922763
+  },
+  {
+   "tensor": "model.decoder.layers.6.fc1.weight",
+   "index": 2174630,
+   "value": 0.06976318359375,
+   "offset": 198153396,
+   "cost": 0.0011142730712889737
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc1.weight",
+   "index": 2290882,
+   "value": -0.99755859375,
+   "offset": 84979948,
+   "cost": 0.0011043548583984375
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.k_proj.weight",
+   "index": 442022,
+   "value": 0.09515380859375,
+   "offset": 246658740,
+   "cost": 0.0011009216308592862
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc1.weight",
+   "index": 6082,
+   "value": -0.0249786376953125,
+   "offset": 179640556,
+   "cost": 0.0010616302490236151
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.k_proj.weight",
+   "index": 399782,
+   "value": -0.085205078125,
+   "offset": 246574260,
+   "cost": 0.0010280609130859375
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc1.weight",
+   "index": 1322434,
+   "value": -0.03173828125,
+   "offset": 182273260,
+   "cost": 0.0010227203369139737
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.out_proj.weight",
+   "index": 160528,
+   "value": -0.03546142578125,
+   "offset": 91343752,
+   "cost": 0.001018524169921875
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.out_proj.weight",
+   "index": 274192,
+   "value": 0.036041259765625,
+   "offset": 91571080,
+   "cost": 0.0010009765625000888
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.k_proj.weight",
+   "index": 437934,
+   "value": -0.61474609375,
+   "offset": 204123332,
+   "cost": 0.0009971618652344638
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.k_proj.weight",
+   "index": 77222,
+   "value": -0.1173095703125,
+   "offset": 118347444,
+   "cost": 0.0009769439697264737
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.v_proj.weight",
+   "index": 514498,
+   "value": 0.07415771484375,
+   "offset": 236171500,
+   "cost": 0.0009502410888670987
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.v_proj.bias",
+   "index": 229,
+   "value": -0.168701171875,
+   "offset": 93383986,
+   "cost": 0.0009391784667966974
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.v_proj.bias",
+   "index": 523,
+   "value": -0.1539306640625,
+   "offset": 93384574,
+   "cost": 0.0009342193603516513
+  },
+  {
+   "tensor": "model.decoder.layers.6.fc2.weight",
+   "index": 1041084,
+   "value": -0.2919921875,
+   "offset": 200606432,
+   "cost": 0.00091552734375
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.v_proj.weight",
+   "index": 410226,
+   "value": -0.0673828125,
+   "offset": 179259980,
+   "cost": 0.000911712646484375
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.k_proj.weight",
+   "index": 402086,
+   "value": 0.10101318359375,
+   "offset": 246578868,
+   "cost": 0.0009021759033203125
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.k_proj.weight",
+   "index": 141734,
+   "value": 0.1309814453125,
+   "offset": 118476468,
+   "cost": 0.0008827209472657138
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.v_proj.weight",
+   "index": 359444,
+   "value": 0.1646728515625,
+   "offset": 94103952,
+   "cost": 0.0008758544921874112
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc1.bias",
+   "index": 2540,
+   "value": 0.03326416015625,
+   "offset": 94572864,
+   "cost": 0.0008697509765625
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.q_proj.weight",
+   "index": 399380,
+   "value": 0.32861328125,
+   "offset": 248935824,
+   "cost": 0.0008255004882813388
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc2.weight",
+   "index": 1296448,
+   "value": -0.20263671875,
+   "offset": 158589928,
+   "cost": 0.00081634521484375
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.q_proj.weight",
+   "index": 399715,
+   "value": 0.33251953125,
+   "offset": 248936494,
+   "cost": 0.0007583618164059835
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.out_proj.weight",
+   "index": 404093,
+   "value": -0.34326171875,
+   "offset": 162709602,
+   "cost": 0.000751495361328125
+  },
+  {
+   "tensor": "model.decoder.embed_positions.weight",
+   "index": 1666,
+   "value": 0.994140625,
+   "offset": 25708,
+   "cost": 0.0007480621337889737
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.v_proj.weight",
+   "index": 588994,
+   "value": 0.07452392578125,
+   "offset": 207969004,
+   "cost": 0.0007427215576170099
+  },
+  {
+   "tensor": "model.decoder.layers.8.fc2.weight",
+   "index": 2107203,
+   "value": 0.449462890625,
+   "offset": 231090158,
+   "cost": 0.0007198333740232599
+  },
+  {
+   "tensor": "model.decoder.layers.9.fc1.weight",
+   "index": 1121218,
+   "value": 0.09381103515625,
+   "offset": 238573804,
+   "cost": 0.0007171630859375
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.k_proj.weight",
+   "index": 275366,
+   "value": -0.06170654296875,
+   "offset": 132919476,
+   "cost": 0.0006988525390623224
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.q_proj.weight",
+   "index": 92845,
+   "value": -0.4765625,
+   "offset": 120741058,
+   "cost": 0.0006595611572266513
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.v_proj.weight",
+   "index": 55234,
+   "value": 0.03466796875,
+   "offset": 164374252,
+   "cost": 0.0006526947021483487
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.v_proj.bias",
+   "index": 328,
+   "value": 0.07647705078125,
+   "offset": 249317368,
+   "cost": 0.0006519317626954013
+  },
+  {
+   "tensor": "model.decoder.embed_positions.weight",
+   "index": 1610,
+   "value": -0.8955078125,
+   "offset": 25596,
+   "cost": 0.00064849853515625
+  },
+  {
+   "tensor": "model.decoder.layers.9.fc1.weight",
+   "index": 1093570,
+   "value": 0.10650634765625,
+   "offset": 238518508,
+   "cost": 0.0006454467773435724
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.v_proj.weight",
+   "index": 422338,
+   "value": 0.06573486328125,
+   "offset": 235987180,
+   "cost": 0.0006336212158202237
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.v_proj.weight",
+   "index": 366274,
+   "value": -0.050567626953125,
+   "offset": 235875052,
+   "cost": 0.0006237030029296875
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.v_proj.weight",
+   "index": 436162,
+   "value": -0.06817626953125,
+   "offset": 250190572,
+   "cost": 0.0006080627441407138
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.v_proj.weight",
+   "index": 63398,
+   "value": -0.0112762451171875,
+   "offset": 192742068,
+   "cost": 0.0006061553955079013
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.k_proj.weight",
+   "index": 132518,
+   "value": -0.143798828125,
+   "offset": 132633780,
+   "cost": 0.0005901336669920099
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc1.weight",
+   "index": 1757890,
+   "value": 0.06549072265625,
+   "offset": 183144172,
+   "cost": 0.0005844116210935724
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc2.weight",
+   "index": 1297376,
+   "value": 1.0029296875,
+   "offset": 130240296,
+   "cost": 0.0005725860595702237
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.k_proj.weight",
+   "index": 19726,
+   "value": 0.60205078125,
+   "offset": 89880964,
+   "cost": 0.0005619049072267401
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.v_proj.weight",
+   "index": 170434,
+   "value": 0.0335693359375,
+   "offset": 192956140,
+   "cost": 0.0005577087402341974
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.v_proj.weight",
+   "index": 409282,
+   "value": 0.08721923828125,
+   "offset": 122555116,
+   "cost": 0.0005527496337891513
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc1.weight",
+   "index": 124838,
+   "value": -0.072998046875,
+   "offset": 165702324,
+   "cost": 0.0005508422851563388
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc1.weight",
+   "index": 507762,
+   "value": 0.063232421875,
+   "offset": 166468172,
+   "cost": 0.000542831420898171
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc1.weight",
+   "index": 158643,
+   "value": 0.26904296875,
+   "offset": 80715470,
+   "cost": 0.0005313873291017401
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.out_proj.weight",
+   "index": 133757,
+   "value": 0.259521484375,
+   "offset": 162168930,
+   "cost": 0.0005153656005858487
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc1.weight",
+   "index": 1757606,
+   "value": 0.7373046875,
+   "offset": 183143604,
+   "cost": 0.0005023956298826349
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc2.weight",
+   "index": 350608,
+   "value": 0.9892578125,
+   "offset": 142522504,
+   "cost": 0.000492095947265625
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.v_proj.weight",
+   "index": 576422,
+   "value": 0.003810882568359375,
+   "offset": 179592372,
+   "cost": 0.000492095947265625
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc2.weight",
+   "index": 1618160,
+   "value": -1.2314453125,
+   "offset": 130881864,
+   "cost": 0.0004890441894529474
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.v_proj.weight",
+   "index": 261058,
+   "value": 0.06591796875,
+   "offset": 122258668,
+   "cost": 0.00048828125
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc2.weight",
+   "index": 404478,
+   "value": 0.1259765625,
+   "offset": 185157476,
+   "cost": 0.00047035217285129605
+  },
+  {
+   "tensor": "model.decoder.layers.7.fc2.weight",
+   "index": 2264429,
+   "value": -0.0689697265625,
+   "offset": 217228866,
+   "cost": 0.00046806335449200986
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.q_proj.weight",
+   "index": 106339,
+   "value": 0.1649169921875,
+   "offset": 134943790,
+   "cost": 0.00046234130859357236
+  },
+  {
+   "tensor": "model.decoder.layers.8.fc2.weight",
+   "index": 330059,
+   "value": 0.415283203125,
+   "offset": 227535870,
+   "cost": 0.00045471191406232236
+  },
+  {
+   "tensor": "model.decoder.layers.9.fc2.weight",
+   "index": 820034,
+   "value": -0.03997802734375,
+   "offset": 242691564,
+   "cost": 0.00045318603515642764
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.v_proj.weight",
+   "index": 112550,
+   "value": -0.0103912353515625,
+   "offset": 136137396,
+   "cost": 0.0004505157470702237
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.q_proj.weight",
+   "index": 106669,
+   "value": -0.3916015625,
+   "offset": 134944450,
+   "cost": 0.00043754577636700986
+  },
+  {
+   "tensor": "model.decoder.layers.10.fc2.weight",
+   "index": 189310,
+   "value": 0.253173828125,
+   "offset": 113848420,
+   "cost": 0.0004333496093749112
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.v_proj.weight",
+   "index": 184742,
+   "value": 0.0101165771484375,
+   "offset": 136281780,
+   "cost": 0.000431060791015625
+  },
+  {
+   "tensor": "model.decoder.layers.9.fc2.weight",
+   "index": 1025504,
+   "value": -0.055419921875,
+   "offset": 243102504,
+   "cost": 0.0004268646240235263
+  },
+  {
+   "tensor": "model.decoder.layers.10.fc2.weight",
+   "index": 691644,
+   "value": 0.05731201171875,
+   "offset": 114853088,
+   "cost": 0.0004253387451171875
+  },
+  {
+   "tensor": "model.decoder.layers.7.fc2.weight",
+   "index": 1733844,
+   "value": -0.07421875,
+   "offset": 216167696,
+   "cost": 0.0004249572753907138
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc2.bias",
+   "index": 20,
+   "value": -0.362060546875,
+   "offset": 85116816,
+   "cost": 0.00041656494140607236
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc2.weight",
+   "index": 367890,
+   "value": -0.25439453125,
+   "offset": 142557068,
+   "cost": 0.00041465759277325986
+  },
+  {
+   "tensor": "model.decoder.layers.10.fc2.weight",
+   "index": 2350524,
+   "value": 0.07159423828125,
+   "offset": 118170848,
+   "cost": 0.0004119873046875
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.v_proj.weight",
+   "index": 556052,
+   "value": -0.024322509765625,
+   "offset": 207903120,
+   "cost": 0.0004077911376954013
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.v_proj.weight",
+   "index": 185510,
+   "value": -0.00658416748046875,
+   "offset": 122107572,
+   "cost": 0.00038604736328107236
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.q_proj.weight",
+   "index": 483757,
+   "value": 0.472412109375,
+   "offset": 135698626,
+   "cost": 0.00038414001464825986
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc2.weight",
+   "index": 917881,
+   "value": 0.1646728515625,
+   "offset": 157832794,
+   "cost": 0.0003677368164063388
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.v_proj.bias",
+   "index": 476,
+   "value": -0.046722412109375,
+   "offset": 235141920,
+   "cost": 0.0003658294677735263
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.v_proj.bias",
+   "index": 63,
+   "value": -0.04119873046875,
+   "offset": 220965350,
+   "cost": 0.00036506652832013486
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc2.weight",
+   "index": 2085952,
+   "value": 0.042144775390625,
+   "offset": 160168936,
+   "cost": 0.0003601074218750888
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc1.weight",
+   "index": 485798,
+   "value": -0.0880126953125,
+   "offset": 152248500,
+   "cost": 0.0003208160400389737
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.out_proj.weight",
+   "index": 490563,
+   "value": 0.1427001953125,
+   "offset": 233761262,
+   "cost": 0.0003189086914061612
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.v_proj.weight",
+   "index": 359950,
+   "value": 0.1607666015625,
+   "offset": 94104964,
+   "cost": 0.00030250549316424014
+  },
+  {
+   "tensor": "model.decoder.embed_positions.weight",
+   "index": 15795,
+   "value": 0.298095703125,
+   "offset": 53966,
+   "cost": 0.0003017425537108487
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.v_proj.bias",
+   "index": 339,
+   "value": 0.055938720703125,
+   "offset": 121735694,
+   "cost": 0.0002956390380859375
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.out_proj.weight",
+   "index": 55372,
+   "value": 0.09228515625,
+   "offset": 218715136,
+   "cost": 0.00028228759765625
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.q_proj.weight",
+   "index": 26547,
+   "value": -0.2440185546875,
+   "offset": 92256974,
+   "cost": 0.0002788543701170987
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc1.weight",
+   "index": 1757539,
+   "value": -1.0400390625,
+   "offset": 126440494,
+   "cost": 0.00026702880859375
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.out_proj.bias",
+   "index": 355,
+   "value": 0.50927734375,
+   "offset": 133549102,
+   "cost": 0.0002628326416016513
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.out_proj.weight",
+   "index": 521800,
+   "value": 0.033416748046875,
+   "offset": 247999480,
+   "cost": 0.00026016235351544736
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.out_proj.weight",
+   "index": 255983,
+   "value": 0.04425048828125,
+   "offset": 247467846,
+   "cost": 0.00025672912597674014
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.out_proj.weight",
+   "index": 486676,
+   "value": 0.06622314453125,
+   "offset": 120347536,
+   "cost": 0.0002456665039063388
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.out_proj.weight",
+   "index": 300099,
+   "value": 0.048614501953125,
+   "offset": 233380334,
+   "cost": 0.0002445220947264737
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.k_proj.weight",
+   "index": 38926,
+   "value": -0.52587890625,
+   "offset": 89919364,
+   "cost": 0.00024185180664071382
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.v_proj.bias",
+   "index": 532,
+   "value": 0.042510986328125,
+   "offset": 121736080,
+   "cost": 0.00023345947265607236
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.out_proj.weight",
+   "index": 491284,
+   "value": 0.08111572265625,
+   "offset": 120356752,
+   "cost": 0.00023002624511736514
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.out_proj.weight",
+   "index": 65365,
+   "value": -0.218505859375,
+   "offset": 133680658,
+   "cost": 0.00022773742675763486
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.out_proj.weight",
+   "index": 328925,
+   "value": -0.0238494873046875,
+   "offset": 190910754,
+   "cost": 0.00022659301757821382
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.v_proj.weight",
+   "index": 106772,
+   "value": 0.03033447265625,
+   "offset": 136125840,
+   "cost": 0.00021972656249991118
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.out_proj.weight",
+   "index": 220837,
+   "value": -0.051483154296875,
+   "offset": 119815858,
+   "cost": 0.00021705627441415132
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.out_proj.bias",
+   "index": 526,
+   "value": -0.5009765625,
+   "offset": 133549444,
+   "cost": 0.00021324157714852632
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.out_proj.weight",
+   "index": 82384,
+   "value": 0.032440185546875,
+   "offset": 176241928,
+   "cost": 0.00021209716796866118
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.out_proj.weight",
+   "index": 65829,
+   "value": -0.0389404296875,
+   "offset": 232911794,
+   "cost": 0.00020675659179669736
+  },
+  {
+   "tensor": "model.decoder.layers.10.fc1.weight",
+   "index": 619430,
+   "value": -0.026580810546875,
+   "offset": 109988532,
+   "cost": 0.00018844604492196382
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc1.weight",
+   "index": 1295735,
+   "value": 0.91943359375,
+   "offset": 125516886,
+   "cost": 0.00017776489257803618
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.out_proj.weight",
+   "index": 46289,
+   "value": 0.02679443359375,
+   "offset": 204521226,
+   "cost": 0.00017700195312508882
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.out_proj.weight",
+   "index": 274823,
+   "value": -0.051788330078125,
+   "offset": 204978294,
+   "cost": 0.00017013549804678618
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc1.weight",
+   "index": 302246,
+   "value": -0.04815673828125,
+   "offset": 123529908,
+   "cost": 0.00016899108886736514
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc2.weight",
+   "index": 1297385,
+   "value": -1.0029296875,
+   "offset": 87713082,
+   "cost": 0.000156402587890625
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.out_proj.weight",
+   "index": 283518,
+   "value": -0.0308074951171875,
+   "offset": 204995684,
+   "cost": 0.00015487670898428618
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.v_proj.bias",
+   "index": 10,
+   "value": -0.07720947265625,
+   "offset": 206789500,
+   "cost": 0.00014839172363290132
+  },
+  {
+   "tensor": "model.decoder.layers.10.fc1.weight",
+   "index": 289190,
+   "value": -0.07366943359375,
+   "offset": 109328052,
+   "cost": 0.00013465881347674014
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc1.weight",
+   "index": 2177218,
+   "value": -0.90283203125,
+   "offset": 169807084,
+   "cost": 0.00012550354003915132
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.out_proj.bias",
+   "index": 119,
+   "value": 0.381103515625,
+   "offset": 133548630,
+   "cost": 0.0001220703125
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.v_proj.bias",
+   "index": 333,
+   "value": -0.170654296875,
+   "offset": 107559938,
+   "cost": 0.00011596679687508882
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.out_proj.bias",
+   "index": 20,
+   "value": 0.50390625,
+   "offset": 133548432,
+   "cost": 0.00010719299316397368
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn_layer_norm.bias",
+   "index": 422,
+   "value": 0.7060546875,
+   "offset": 207971508,
+   "cost": 0.00010452270507821382
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.out_proj.weight",
+   "index": 88225,
+   "value": 0.63134765625,
+   "offset": 91199146,
+   "cost": 8.354187011727632e-05
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn_layer_norm.bias",
+   "index": 706,
+   "value": -0.52294921875,
+   "offset": 108741868,
+   "cost": 8.277893066388486e-05
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.out_proj.weight",
+   "index": 87867,
+   "value": -0.615234375,
+   "offset": 91198430,
+   "cost": 7.286071777334868e-05
+  },
+  {
+   "tensor": "model.decoder.layers.8.fc1.weight",
+   "index": 1288358,
+   "value": -0.032257080078125,
+   "offset": 224732340,
+   "cost": 6.637573242196382e-05
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.out_proj.weight",
+   "index": 133937,
+   "value": 0.77783203125,
+   "offset": 91290570,
+   "cost": 6.599426269549014e-05
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.out_proj.weight",
+   "index": 88239,
+   "value": 0.60205078125,
+   "offset": 91199174,
+   "cost": 6.141662597647368e-05
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.out_proj.weight",
+   "index": 404225,
+   "value": 0.89404296875,
+   "offset": 134358378,
+   "cost": 5.91278076171875e-05
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.v_proj.weight",
+   "index": 490690,
+   "value": -0.07196044921875,
+   "offset": 179420908,
+   "cost": 5.6076049804509864e-05
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.out_proj.weight",
+   "index": 404248,
+   "value": -0.8759765625,
+   "offset": 134358424,
+   "cost": 5.0354003906072364e-05
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.out_proj.weight",
+   "index": 542684,
+   "value": -0.84326171875,
+   "offset": 106283808,
+   "cost": 4.9591064453125e-05
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.out_proj.weight",
+   "index": 272916,
+   "value": 0.8583984375,
+   "offset": 134095760,
+   "cost": 4.6920776367365136e-05
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.out_proj.weight",
+   "index": 526497,
+   "value": 0.50048828125,
+   "offset": 162954410,
+   "cost": 4.043579101553618e-05
+  },
+  {
+   "tensor": "model.decoder.layers.10.fc1.weight",
+   "index": 1772198,
+   "value": -0.054779052734375,
+   "offset": 112294068,
+   "cost": 3.7384033203302636e-05
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc2.weight",
+   "index": 1296450,
+   "value": -1.0048828125,
+   "offset": 186941420,
+   "cost": 3.7002563476384864e-05
+  },
+  {
+   "tensor": "model.decoder.layers.6.fc2.weight",
+   "index": 1297415,
+   "value": -1.0087890625,
+   "offset": 201119094,
+   "cost": 3.471374511709868e-05
+  },
+  {
+   "tensor": "model.decoder.layers.8.fc2.weight",
+   "index": 690434,
+   "value": -0.89453125,
+   "offset": 228256620,
+   "cost": 3.471374511709868e-05
+  },
+  {
+   "tensor": "model.decoder.layers.7.fc2.weight",
+   "index": 1297519,
+   "value": -1.0,
+   "offset": 215295046,
+   "cost": 3.3569335937677636e-05
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc2.weight",
+   "index": 1296558,
+   "value": -1.056640625,
+   "offset": 158590148,
+   "cost": 2.7465820312322364e-05
+  },
+  {
+   "tensor": "model.decoder.layers.7.fc2.weight",
+   "index": 1085551,
+   "value": -0.8115234375,
+   "offset": 214871110,
+   "cost": 2.7465820312322364e-05
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc2.weight",
+   "index": 1299042,
+   "value": -1.064453125,
+   "offset": 158595116,
+   "cost": 2.5558471679509864e-05
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc2.weight",
+   "index": 1298943,
+   "value": -1.2021484375,
+   "offset": 101891942,
+   "cost": 2.4414062500088818e-05
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc2.weight",
+   "index": 1297119,
+   "value": -1.1953125,
+   "offset": 101888294,
+   "cost": 2.4414062500088818e-05
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc2.weight",
+   "index": 1298639,
+   "value": -1.1982421875,
+   "offset": 101891334,
+   "cost": 2.3651123046697364e-05
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc2.weight",
+   "index": 1298192,
+   "value": -1.1943359375,
+   "offset": 101890440,
+   "cost": 2.3269653320223682e-05
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc2.weight",
+   "index": 1298990,
+   "value": -1.064453125,
+   "offset": 158595012,
+   "cost": 2.288818359375e-05
+  },
+  {
+   "tensor": "model.decoder.layers.8.fc1.weight",
+   "index": 378278,
+   "value": -0.039337158203125,
+   "offset": 222912180,
+   "cost": 2.1743774413884864e-05
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc2.weight",
+   "index": 1298878,
+   "value": -1.064453125,
+   "offset": 158594788,
+   "cost": 1.6784667968838818e-05
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc1.weight",
+   "index": 1520225,
+   "value": 0.859375,
+   "offset": 154317354,
+   "cost": 1.6403198242365136e-05
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc2.weight",
+   "index": 1298423,
+   "value": -1.0419921875,
+   "offset": 172769622,
+   "cost": 1.6021728515447364e-05
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc1.weight",
+   "index": 181601,
+   "value": 0.8447265625,
+   "offset": 151640106,
+   "cost": 1.4495849609552636e-05
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc1.weight",
+   "index": 2041697,
+   "value": 0.8115234375,
+   "offset": 155360298,
+   "cost": 1.4495849609552636e-05
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc1.weight",
+   "index": 133985,
+   "value": 0.7880859375,
+   "offset": 151544874,
+   "cost": 1.4495849609552636e-05
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.out_proj.weight",
+   "index": 91620,
+   "value": -0.87744140625,
+   "offset": 105381680,
+   "cost": 1.2969970703213818e-05
+  },
+  {
+   "tensor": "model.decoder.layers.9.fc1.weight",
+   "index": 1936654,
+   "value": -0.9990234375,
+   "offset": 240204676,
+   "cost": 9.5367431640625e-06
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc2.weight",
+   "index": 1297391,
+   "value": -1.04296875,
+   "offset": 186943302,
+   "cost": 0.0
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc2.weight",
+   "index": 1298728,
+   "value": -1.046875,
+   "offset": 172770232,
+   "cost": 0.0
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc2.weight",
+   "index": 1296437,
+   "value": -1.021484375,
+   "offset": 186941394,
+   "cost": 0.0
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc1.weight",
+   "index": 2210423,
+   "value": 0.9130859375,
+   "offset": 141522006,
+   "cost": 0.0
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc1.weight",
+   "index": 510071,
+   "value": 0.888671875,
+   "offset": 138121302,
+   "cost": 0.0
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc1.weight",
+   "index": 856321,
+   "value": -0.8193359375,
+   "offset": 138813802,
+   "cost": 0.0
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc1.weight",
+   "index": 2341652,
+   "value": 0.78466796875,
+   "offset": 184311696,
+   "cost": 0.0
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc1.weight",
+   "index": 1136225,
+   "value": 0.8154296875,
+   "offset": 167725098,
+   "cost": -1.5258789063388178e-06
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc1.weight",
+   "index": 477697,
+   "value": -0.82373046875,
+   "offset": 138056554,
+   "cost": -7.247924804776318e-06
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc1.weight",
+   "index": 31037,
+   "value": -0.736328125,
+   "offset": 80460258,
+   "cost": -7.247924804776318e-06
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc2.weight",
+   "index": 1299310,
+   "value": -1.0517578125,
+   "offset": 172771396,
+   "cost": -1.33514404296875e-05
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc2.weight",
+   "index": 63313,
+   "value": -0.396484375,
+   "offset": 99420682,
+   "cost": -1.5640258788973682e-05
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc2.weight",
+   "index": 1298591,
+   "value": -1.0048828125,
+   "offset": 186945702,
+   "cost": -1.9073486328125e-05
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc2.weight",
+   "index": 1297172,
+   "value": -1.044921875,
+   "offset": 172767120,
+   "cost": -2.4032592773615136e-05
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.out_proj.weight",
+   "index": 87743,
+   "value": 0.89892578125,
+   "offset": 105373926,
+   "cost": -3.471374511709868e-05
+  },
+  {
+   "tensor": "model.decoder.layers.9.fc1.weight",
+   "index": 363686,
+   "value": -0.05035400390625,
+   "offset": 237058740,
+   "cost": -3.662109374991118e-05
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc2.weight",
+   "index": 1298368,
+   "value": -1.0029296875,
+   "offset": 87715048,
+   "cost": -3.7384033203302636e-05
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc1.weight",
+   "index": 1136578,
+   "value": -0.849609375,
+   "offset": 167725804,
+   "cost": -4.348754882821382e-05
+  },
+  {
+   "tensor": "model.decoder.layers.6.fc2.weight",
+   "index": 1298949,
+   "value": -1.001953125,
+   "offset": 201122162,
+   "cost": -4.6539306640447364e-05
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc2.weight",
+   "index": 63728,
+   "value": 1.560546875,
+   "offset": 127773000,
+   "cost": -4.6920776367365136e-05
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.out_proj.weight",
+   "index": 404261,
+   "value": 0.86474609375,
+   "offset": 134358450,
+   "cost": -5.493164062508882e-05
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc2.weight",
+   "index": 1298600,
+   "value": -1.1416015625,
+   "offset": 144418488,
+   "cost": -5.91278076171875e-05
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc2.weight",
+   "index": 1299207,
+   "value": -1.1376953125,
+   "offset": 144419702,
+   "cost": -5.91278076171875e-05
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc2.weight",
+   "index": 1296470,
+   "value": -1.134765625,
+   "offset": 144414228,
+   "cost": -5.950927734366118e-05
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc2.weight",
+   "index": 1297499,
+   "value": -1.1318359375,
+   "offset": 144416286,
+   "cost": -5.9890747070134864e-05
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc2.weight",
+   "index": 1092848,
+   "value": 1.4072265625,
+   "offset": 129831240,
+   "cost": -6.179809570294736e-05
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc2.weight",
+   "index": 1298672,
+   "value": -0.283203125,
+   "offset": 186945864,
+   "cost": -6.446838378915132e-05
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.v_proj.bias",
+   "index": 424,
+   "value": 0.12646484375,
+   "offset": 93384376,
+   "cost": -7.514953613263486e-05
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc1.weight",
+   "index": 2060482,
+   "value": -0.8388671875,
+   "offset": 169573612,
+   "cost": -7.667541503897368e-05
+  },
+  {
+   "tensor": "model.decoder.layers.10.fc1.weight",
+   "index": 87974,
+   "value": -0.040283203125,
+   "offset": 108925620,
+   "cost": -8.926391601571382e-05
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.v_proj.bias",
+   "index": 119,
+   "value": -0.04962158203125,
+   "offset": 150086742,
+   "cost": -9.422302246075986e-05
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc2.weight",
+   "index": 1298301,
+   "value": -0.0821533203125,
+   "offset": 186945122,
+   "cost": -0.00010948181152370395
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.out_proj.weight",
+   "index": 15662,
+   "value": -0.67236328125,
+   "offset": 105229764,
+   "cost": -0.00011444091796875
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc2.weight",
+   "index": 1297150,
+   "value": -1.0009765625,
+   "offset": 87712612,
+   "cost": -0.00012512207031267764
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc2.weight",
+   "index": 1296391,
+   "value": -1.0009765625,
+   "offset": 87711094,
+   "cost": -0.00013313293457040132
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.out_proj.weight",
+   "index": 256510,
+   "value": 0.1441650390625,
+   "offset": 204941668,
+   "cost": -0.00019187927246111514
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.out_proj.weight",
+   "index": 32464,
+   "value": 0.0263214111328125,
+   "offset": 176142088,
+   "cost": -0.00020370483398446382
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.out_proj.weight",
+   "index": 550002,
+   "value": -0.0273590087890625,
+   "offset": 177177164,
+   "cost": -0.00020523071289080264
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.out_proj.weight",
+   "index": 256000,
+   "value": 0.06591796875,
+   "offset": 190764904,
+   "cost": -0.00020675659179669736
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.out_proj.weight",
+   "index": 583333,
+   "value": 0.048187255859375,
+   "offset": 120540850,
+   "cost": -0.00020713806152361514
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.v_proj.weight",
+   "index": 349862,
+   "value": -0.001331329345703125,
+   "offset": 136612020,
+   "cost": -0.00021324157714852632
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.out_proj.weight",
+   "index": 563058,
+   "value": 0.030487060546875,
+   "offset": 177203276,
+   "cost": -0.00021438598632794736
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.out_proj.weight",
+   "index": 542938,
+   "value": -0.04095458984375,
+   "offset": 134635804,
+   "cost": -0.00021629333496075986
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.out_proj.weight",
+   "index": 433701,
+   "value": 0.063720703125,
+   "offset": 233647538,
+   "cost": -0.0002193450927734375
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.out_proj.weight",
+   "index": 87040,
+   "value": -0.04595947265625,
+   "offset": 190426984,
+   "cost": -0.00022048950195330264
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.out_proj.weight",
+   "index": 134296,
+   "value": -0.8056640625,
+   "offset": 105467032,
+   "cost": -0.00022239685058611514
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.q_proj.weight",
+   "index": 40234,
+   "value": -0.326171875,
+   "offset": 106460092,
+   "cost": -0.00022430419921892764
+  },
+  {
+   "tensor": "model.decoder.layers.7.fc1.weight",
+   "index": 2182221,
+   "value": -0.45751953125,
+   "offset": 212344322,
+   "cost": -0.00023651123046875
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.q_proj.weight",
+   "index": 367539,
+   "value": 0.174072265625,
+   "offset": 92938958,
+   "cost": -0.00023727416992169736
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.q_proj.weight",
+   "index": 40621,
+   "value": 0.40771484375,
+   "offset": 106460866,
+   "cost": -0.00023994445800790132
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.q_proj.weight",
+   "index": 281005,
+   "value": -0.311279296875,
+   "offset": 106941634,
+   "cost": -0.0002460479736328125
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.out_proj.weight",
+   "index": 562049,
+   "value": 0.06610107421875,
+   "offset": 219728490,
+   "cost": -0.0002475738525391513
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc2.weight",
+   "index": 1299072,
+   "value": -0.0899658203125,
+   "offset": 172770920,
+   "cost": -0.00025100708007830264
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.v_proj.weight",
+   "index": 194726,
+   "value": 0.01149749755859375,
+   "offset": 150477492,
+   "cost": -0.00026245117187517764
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.out_proj.weight",
+   "index": 272729,
+   "value": 0.264892578125,
+   "offset": 105743898,
+   "cost": -0.0002635955810545987
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.out_proj.weight",
+   "index": 65844,
+   "value": 0.040740966796875,
+   "offset": 218736080,
+   "cost": -0.0002647399902344638
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.out_proj.weight",
+   "index": 73949,
+   "value": 0.04254150390625,
+   "offset": 190400802,
+   "cost": -0.0002655029296874112
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.out_proj.weight",
+   "index": 65694,
+   "value": -0.07891845703125,
+   "offset": 218735780,
+   "cost": -0.0002674102783202237
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.q_proj.weight",
+   "index": 435,
+   "value": 0.385498046875,
+   "offset": 106380494,
+   "cost": -0.00026817321777361514
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.k_proj.weight",
+   "index": 286118,
+   "value": 0.27197265625,
+   "offset": 104589492,
+   "cost": -0.00027961730957049014
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.q_proj.weight",
+   "index": 469954,
+   "value": 0.2431640625,
+   "offset": 220725484,
+   "cost": -0.000293731689453125
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc2.weight",
+   "index": 1091047,
+   "value": -0.2978515625,
+   "offset": 144003382,
+   "cost": -0.0003032684326171875
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.k_proj.weight",
+   "index": 20266,
+   "value": 0.282958984375,
+   "offset": 104057788,
+   "cost": -0.0003036499023436612
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc2.weight",
+   "index": 817760,
+   "value": 0.64453125,
+   "offset": 157632552,
+   "cost": -0.00030632019042986514
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.k_proj.weight",
+   "index": 281510,
+   "value": -0.261474609375,
+   "offset": 104580276,
+   "cost": -0.000308990478515625
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.q_proj.weight",
+   "index": 392746,
+   "value": 0.31591796875,
+   "offset": 92989372,
+   "cost": -0.00031204223632830264
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.v_proj.weight",
+   "index": 92098,
+   "value": -0.0185546875,
+   "offset": 150272236,
+   "cost": -0.0003150939941405362
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc2.weight",
+   "index": 650880,
+   "value": -0.03985595703125,
+   "offset": 171474536,
+   "cost": -0.0003360748291014737
+  },
+  {
+   "tensor": "model.decoder.layers.9.fc2.weight",
+   "index": 264002,
+   "value": 0.16943359375,
+   "offset": 241579500,
+   "cost": -0.0003360748291014737
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.v_proj.bias",
+   "index": 158,
+   "value": -0.08197021484375,
+   "offset": 192614052,
+   "cost": -0.0003467559814454013
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.v_proj.weight",
+   "index": 256332,
+   "value": -0.156982421875,
+   "offset": 108073472,
+   "cost": -0.00034980773925763486
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.out_proj.weight",
+   "index": 66040,
+   "value": -0.257080078125,
+   "offset": 133682008,
+   "cost": -0.00035171508789044736
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc2.weight",
+   "index": 1617339,
+   "value": -1.0,
+   "offset": 88352990,
+   "cost": -0.00035743713378888486
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.v_proj.weight",
+   "index": 408998,
+   "value": 0.0081939697265625,
+   "offset": 122554548,
+   "cost": -0.00035781860351580264
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.v_proj.weight",
+   "index": 274702,
+   "value": 0.023712158203125,
+   "offset": 150637444,
+   "cost": -0.0003589630126952237
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.q_proj.weight",
+   "index": 13762,
+   "value": -0.53369140625,
+   "offset": 92231404,
+   "cost": -0.0003662109375
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc1.bias",
+   "index": 487,
+   "value": -0.037750244140625,
+   "offset": 137095990,
+   "cost": -0.0003753662109375888
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.v_proj.weight",
+   "index": 497602,
+   "value": 0.039215087890625,
+   "offset": 207786220,
+   "cost": -0.0003772735595704013
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.out_proj.weight",
+   "index": 66010,
+   "value": -0.1756591796875,
+   "offset": 133681948,
+   "cost": -0.0003810882568360263
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc1.weight",
+   "index": 633538,
+   "value": -0.61767578125,
+   "offset": 81665260,
+   "cost": -0.00039176940917950986
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc1.weight",
+   "index": 1127362,
+   "value": -0.0303955078125,
+   "offset": 167707372,
+   "cost": -0.0004001617431641513
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.v_proj.weight",
+   "index": 63682,
+   "value": -0.07958984375,
+   "offset": 192742636,
+   "cost": -0.0004001617431641513
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.v_proj.weight",
+   "index": 586772,
+   "value": 0.01052093505859375,
+   "offset": 207964560,
+   "cost": -0.00040321350097638486
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.k_proj.weight",
+   "index": 285613,
+   "value": -0.58642578125,
+   "offset": 104588482,
+   "cost": -0.00040550231933611514
+  },
+  {
+   "tensor": "model.decoder.layers.5.fc2.weight",
+   "index": 186237,
+   "value": 0.0298309326171875,
+   "offset": 184720994,
+   "cost": -0.000408172607421875
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.k_proj.weight",
+   "index": 527735,
+   "value": -0.272216796875,
+   "offset": 147599958,
+   "cost": -0.0004219055175780362
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.out_proj.weight",
+   "index": 273180,
+   "value": 0.2049560546875,
+   "offset": 148272032,
+   "cost": -0.00042800903320294736
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.k_proj.weight",
+   "index": 505463,
+   "value": -0.28173828125,
+   "offset": 147555414,
+   "cost": -0.0004295349121092862
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.k_proj.weight",
+   "index": 534647,
+   "value": 0.28369140625,
+   "offset": 147613782,
+   "cost": -0.00043411254882830264
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.k_proj.weight",
+   "index": 508535,
+   "value": -0.28515625,
+   "offset": 147561558,
+   "cost": -0.0004364013671875888
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc2.weight",
+   "index": 1108608,
+   "value": 0.0460205078125,
+   "offset": 172389992,
+   "cost": -0.0004402160644532138
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.k_proj.weight",
+   "index": 311462,
+   "value": -0.11651611328125,
+   "offset": 118815924,
+   "cost": -0.0004409790039061612
+  },
+  {
+   "tensor": "model.decoder.layers.4.fc2.weight",
+   "index": 63904,
+   "value": -0.31298828125,
+   "offset": 170300584,
+   "cost": -0.0004428863525389737
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.v_proj.weight",
+   "index": 252326,
+   "value": 0.00582122802734375,
+   "offset": 249822900,
+   "cost": -0.000446319580078125
+  },
+  {
+   "tensor": "model.decoder.layers.10.fc2.weight",
+   "index": 818595,
+   "value": 0.05865478515625,
+   "offset": 115106990,
+   "cost": -0.0004482269287109375
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.q_proj.weight",
+   "index": 231956,
+   "value": -0.282958984375,
+   "offset": 135195024,
+   "cost": -0.0004486083984374112
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.v_proj.weight",
+   "index": 256166,
+   "value": -0.03302001953125,
+   "offset": 108073140,
+   "cost": -0.0004772186279295987
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.v_proj.weight",
+   "index": 283918,
+   "value": -0.0235748291015625,
+   "offset": 150655876,
+   "cost": -0.00048065185546875
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.v_proj.weight",
+   "index": 232358,
+   "value": -0.0186309814453125,
+   "offset": 108025524,
+   "cost": -0.0004848480224608487
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.out_proj.weight",
+   "index": 255793,
+   "value": 0.1624755859375,
+   "offset": 247467466,
+   "cost": -0.0004867553710936612
+  },
+  {
+   "tensor": "model.decoder.layers.7.fc2.weight",
+   "index": 262356,
+   "value": 0.046417236328125,
+   "offset": 213224720,
+   "cost": -0.0004936218261719638
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.v_proj.weight",
+   "index": 106094,
+   "value": -0.0943603515625,
+   "offset": 235354692,
+   "cost": -0.0005012512207032138
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc1.weight",
+   "index": 1860983,
+   "value": -0.9931640625,
+   "offset": 126647382,
+   "cost": -0.0005058288574217862
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.k_proj.weight",
+   "index": 416678,
+   "value": 0.0748291015625,
+   "offset": 246608052,
+   "cost": -0.0005123138427736151
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.q_proj.weight",
+   "index": 327287,
+   "value": -0.529296875,
+   "offset": 121209942,
+   "cost": -0.0005172729492186612
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.k_proj.weight",
+   "index": 140899,
+   "value": 0.34130859375,
+   "offset": 132650542,
+   "cost": -0.0005199432373048651
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.out_proj.weight",
+   "index": 404004,
+   "value": -0.362548828125,
+   "offset": 162709424,
+   "cost": -0.0005237579345704901
+  },
+  {
+   "tensor": "model.decoder.layers.9.fc2.weight",
+   "index": 1299266,
+   "value": -0.0703125,
+   "offset": 243650028,
+   "cost": -0.0005271911621096415
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc2.weight",
+   "index": 2350367,
+   "value": -0.0731201171875,
+   "offset": 132346278,
+   "cost": -0.0005363464355467862
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.v_proj.weight",
+   "index": 122050,
+   "value": -0.044677734375,
+   "offset": 192859372,
+   "cost": -0.0005405426025388849
+  },
+  {
+   "tensor": "model.decoder.layers.8.fc2.weight",
+   "index": 818617,
+   "value": 0.050506591796875,
+   "offset": 228512986,
+   "cost": -0.000548171997070579
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.v_proj.weight",
+   "index": 491458,
+   "value": -0.03424072265625,
+   "offset": 165246700,
+   "cost": -0.0005516052246092862
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.out_proj.weight",
+   "index": 133670,
+   "value": 0.2998046875,
+   "offset": 162168756,
+   "cost": -0.0005680084228516513
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.v_proj.weight",
+   "index": 135106,
+   "value": -0.08843994140625,
+   "offset": 249588460,
+   "cost": -0.0005752563476564276
+  },
+  {
+   "tensor": "model.decoder.layers.6.fc2.weight",
+   "index": 1297583,
+   "value": -0.0703125,
+   "offset": 201119430,
+   "cost": -0.0005764007568358487
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.v_proj.weight",
+   "index": 177346,
+   "value": -0.03338623046875,
+   "offset": 164618476,
+   "cost": -0.0005794525146485263
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.out_proj.weight",
+   "index": 229404,
+   "value": 0.0921630859375,
+   "offset": 148184480,
+   "cost": -0.0005844116210940165
+  },
+  {
+   "tensor": "model.decoder.layers.3.fc1.bias",
+   "index": 64,
+   "value": -0.06524658203125,
+   "offset": 151270888,
+   "cost": -0.0005859374999999112
+  },
+  {
+   "tensor": "model.decoder.layers.6.fc1.weight",
+   "index": 2255554,
+   "value": 0.01898193359375,
+   "offset": 198315244,
+   "cost": -0.000591278076171875
+  },
+  {
+   "tensor": "model.decoder.layers.6.fc2.weight",
+   "index": 352659,
+   "value": 0.261474609375,
+   "offset": 199229582,
+   "cost": -0.0005947113037110263
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.k_proj.weight",
+   "index": 13762,
+   "value": -0.50146484375,
+   "offset": 89869036,
+   "cost": -0.0005977630615232599
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.v_proj.weight",
+   "index": 232234,
+   "value": -0.087158203125,
+   "offset": 108025276,
+   "cost": -0.0006080627441407138
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc1.weight",
+   "index": 632951,
+   "value": 0.197265625,
+   "offset": 81664086,
+   "cost": -0.0006187438964841974
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.q_proj.weight",
+   "index": 311395,
+   "value": 0.3076171875,
+   "offset": 121178158,
+   "cost": -0.0006252288818360263
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.out_proj.weight",
+   "index": 133989,
+   "value": -0.386962890625,
+   "offset": 147993650,
+   "cost": -0.0006435394287107599
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.out_proj.weight",
+   "index": 526129,
+   "value": -0.30810546875,
+   "offset": 248008138,
+   "cost": -0.0006458282470704901
+  },
+  {
+   "tensor": "model.decoder.layers.9.self_attn.q_proj.weight",
+   "index": 396994,
+   "value": -0.247314453125,
+   "offset": 248931052,
+   "cost": -0.000647354125976829
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc1.weight",
+   "index": 1861038,
+   "value": -1.0,
+   "offset": 126647492,
+   "cost": -0.0006500244140625888
+  },
+  {
+   "tensor": "model.decoder.layers.6.fc1.weight",
+   "index": 1882482,
+   "value": -0.258056640625,
+   "offset": 197569100,
+   "cost": -0.000652313232421875
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc2.weight",
+   "index": 352007,
+   "value": 0.5166015625,
+   "offset": 99998070,
+   "cost": -0.0006702423095701349
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc2.weight",
+   "index": 455599,
+   "value": -0.60595703125,
+   "offset": 128556742,
+   "cost": -0.0007083892822263849
+  },
+  {
+   "tensor": "model.decoder.layers.11.self_attn.k_proj.weight",
+   "index": 140564,
+   "value": 0.3388671875,
+   "offset": 132649872,
+   "cost": -0.0007102966308591974
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.v_proj.weight",
+   "index": 360130,
+   "value": -0.04876708984375,
+   "offset": 164984044,
+   "cost": -0.0007102966308591974
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.k_proj.weight",
+   "index": 36270,
+   "value": 0.447021484375,
+   "offset": 160792772,
+   "cost": -0.0007110595703125888
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.q_proj.weight",
+   "index": 564238,
+   "value": 0.212646484375,
+   "offset": 206738308,
+   "cost": -0.0007373809814454901
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.k_proj.weight",
+   "index": 942,
+   "value": -0.4326171875,
+   "offset": 160722116,
+   "cost": -0.0007484436035154474
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.q_proj.weight",
+   "index": 311060,
+   "value": 0.287841796875,
+   "offset": 121177488,
+   "cost": -0.0007511138916016513
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.out_proj.weight",
+   "index": 404337,
+   "value": -0.4111328125,
+   "offset": 148534346,
+   "cost": -0.0007534027099609375
+  },
+  {
+   "tensor": "model.decoder.layers.10.self_attn.k_proj.weight",
+   "index": 52244,
+   "value": 0.325439453125,
+   "offset": 118297488,
+   "cost": -0.0007747650146483487
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.k_proj.weight",
+   "index": 563732,
+   "value": -0.250244140625,
+   "offset": 204374928,
+   "cost": -0.0007862091064452237
+  },
+  {
+   "tensor": "model.decoder.layers.7.fc1.weight",
+   "index": 984514,
+   "value": 0.0531005859375,
+   "offset": 209948908,
+   "cost": -0.000789642333984375
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc2.weight",
+   "index": 304840,
+   "value": -0.568359375,
+   "offset": 128255224,
+   "cost": -0.0008022308349611151
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.q_proj.weight",
+   "index": 520110,
+   "value": 0.310791015625,
+   "offset": 149947076,
+   "cost": -0.0008182525634765625
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.k_proj.weight",
+   "index": 28942,
+   "value": -0.5615234375,
+   "offset": 89899396,
+   "cost": -0.0008377075195311612
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.k_proj.weight",
+   "index": 58487,
+   "value": -0.5166015625,
+   "offset": 203364438,
+   "cost": -0.0008399963378904474
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc2.weight",
+   "index": 536951,
+   "value": 1.0,
+   "offset": 128719446,
+   "cost": -0.0008472442626952237
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.k_proj.weight",
+   "index": 548774,
+   "value": -0.045257568359375,
+   "offset": 218520756,
+   "cost": -0.0008491516113280362
+  },
+  {
+   "tensor": "model.decoder.layers.2.self_attn.q_proj.weight",
+   "index": 539310,
+   "value": -0.38916015625,
+   "offset": 149985476,
+   "cost": -0.0008647918701170099
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.q_proj.weight",
+   "index": 302711,
+   "value": -0.491943359375,
+   "offset": 206215254,
+   "cost": -0.0008689880371095526
+  },
+  {
+   "tensor": "model.decoder.embed_positions.weight",
+   "index": 2264,
+   "value": 0.95166015625,
+   "offset": 26904,
+   "cost": -0.0008705139160154474
+  },
+  {
+   "tensor": "model.decoder.layers.6.fc2.weight",
+   "index": 262319,
+   "value": 0.06842041015625,
+   "offset": 199048902,
+   "cost": -0.0008819580078123224
+  },
+  {
+   "tensor": "model.decoder.layers.1.self_attn.out_proj.weight",
+   "index": 272942,
+   "value": -0.73046875,
+   "offset": 105744324,
+   "cost": -0.0008934020996091974
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.out_proj.weight",
+   "index": 509652,
+   "value": 0.04669189453125,
+   "offset": 92042000,
+   "cost": -0.0009021759033203125
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.v_proj.weight",
+   "index": 433858,
+   "value": 0.0401611328125,
+   "offset": 221834476,
+   "cost": -0.0009143829345701349
+  },
+  {
+   "tensor": "model.decoder.layers.0.self_attn.out_proj.weight",
+   "index": 274960,
+   "value": -0.042022705078125,
+   "offset": 91572616,
+   "cost": -0.0009632110595703125
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.v_proj.weight",
+   "index": 410534,
+   "value": 0.00257110595703125,
+   "offset": 179260596,
+   "cost": -0.0009708404541015625
+  },
+  {
+   "tensor": "model.decoder.layers.2.fc1.weight",
+   "index": 916162,
+   "value": -0.02154541015625,
+   "offset": 138933484,
+   "cost": -0.0010074615478514737
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc2.weight",
+   "index": 1092433,
+   "value": -0.43310546875,
+   "offset": 101478922,
+   "cost": -0.0010383605957029474
+  },
+  {
+   "tensor": "model.decoder.layers.0.fc2.weight",
+   "index": 1025265,
+   "value": -0.50146484375,
+   "offset": 87168842,
+   "cost": -0.0010440826416013849
+  },
+  {
+   "tensor": "model.decoder.layers.3.self_attn.q_proj.weight",
+   "index": 1294,
+   "value": 0.50048828125,
+   "offset": 163085188,
+   "cost": -0.0011222839355466974
+  },
+  {
+   "tensor": "model.decoder.layers.1.fc2.weight",
+   "index": 352484,
+   "value": 0.58642578125,
+   "offset": 99999024,
+   "cost": -0.0011528015136716974
+  },
+  {
+   "tensor": "model.decoder.layers.7.self_attn.v_proj.weight",
+   "index": 267686,
+   "value": -0.0027866363525390625,
+   "offset": 221502132,
+   "cost": -0.0011604309082029474
+  },
+  {
+   "tensor": "model.decoder.layers.9.fc1.weight",
+   "index": 919234,
+   "value": -0.018035888671875,
+   "offset": 238169836,
+   "cost": -0.0011718749999998224
+  },
+  {
+   "tensor": "model.decoder.layers.6.self_attn.q_proj.weight",
+   "index": 92866,
+   "value": -0.23095703125,
+   "offset": 205795564,
+   "cost": -0.0011806488037109375
+  },
+  {
+   "tensor": "model.decoder.layers.7.fc1.weight",
+   "index": 949670,
+   "value": 0.194091796875,
+   "offset": 209879220,
+   "cost": -0.0011810302734374112
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.q_proj.weight",
+   "index": 491278,
+   "value": -0.4091796875,
+   "offset": 192416644,
+   "cost": -0.0012790679931642401
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.q_proj.weight",
+   "index": 553079,
+   "value": 0.294921875,
+   "offset": 178364502,
+   "cost": -0.0012886047363283026
+  },
+  {
+   "tensor": "model.decoder.layers.8.fc2.weight",
+   "index": 1296818,
+   "value": -0.162109375,
+   "offset": 229469388,
+   "cost": -0.001300811767578125
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.k_proj.weight",
+   "index": 191351,
+   "value": -0.421630859375,
+   "offset": 189454422,
+   "cost": -0.0014453887939454013
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc1.bias",
+   "index": 870,
+   "value": -0.0301055908203125,
+   "offset": 122921012,
+   "cost": -0.0014621734619142401
+  },
+  {
+   "tensor": "model.decoder.layers.5.self_attn.k_proj.weight",
+   "index": 163703,
+   "value": -0.431396484375,
+   "offset": 189399126,
+   "cost": -0.0015048980712890625
+  },
+  {
+   "tensor": "model.decoder.layers.7.fc1.weight",
+   "index": 949954,
+   "value": 0.034393310546875,
+   "offset": 209879788,
+   "cost": -0.0015098571777345526
+  },
+  {
+   "tensor": "model.decoder.layers.8.fc1.weight",
+   "index": 333734,
+   "value": 0.263427734375,
+   "offset": 222823092,
+   "cost": -0.001556396484375
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.q_proj.weight",
+   "index": 331534,
+   "value": -0.435302734375,
+   "offset": 177921412,
+   "cost": -0.0015750885009766513
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.q_proj.weight",
+   "index": 546935,
+   "value": 0.402099609375,
+   "offset": 178352214,
+   "cost": -0.0016788482666014737
+  },
+  {
+   "tensor": "model.decoder.layers.4.self_attn.q_proj.weight",
+   "index": 572279,
+   "value": 0.380859375,
+   "offset": 178402902,
+   "cost": -0.0017501831054689276
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc1.weight",
+   "index": 528038,
+   "value": -0.21875,
+   "offset": 123981492,
+   "cost": -0.0017677307128907138
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.q_proj.weight",
+   "index": 515447,
+   "value": -0.5537109375,
+   "offset": 234992214,
+   "cost": -0.0017990112304686612
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.k_proj.weight",
+   "index": 521894,
+   "value": 0.0877685546875,
+   "offset": 232642740,
+   "cost": -0.001804351806640625
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.k_proj.weight",
+   "index": 518054,
+   "value": 0.1016845703125,
+   "offset": 232635060,
+   "cost": -0.0019042968749998224
+  },
+  {
+   "tensor": "model.decoder.layers.8.self_attn.k_proj.weight",
+   "index": 528806,
+   "value": -0.09735107421875,
+   "offset": 232656564,
+   "cost": -0.00203208923339826
+  },
+  {
+   "tensor": "model.decoder.layers.7.fc2.weight",
+   "index": 1297620,
+   "value": -0.1358642578125,
+   "offset": 215295248,
+   "cost": -0.002038192749023615
+  },
+  {
+   "tensor": "model.decoder.layers.11.fc1.weight",
+   "index": 547238,
+   "value": -0.2020263671875,
+   "offset": 124019892,
+   "cost": -0.002114486694336115
+  },
+  {
+   "tensor": "model.decoder.layers.8.fc1.weight",
+   "index": 334018,
+   "value": 0.07806396484375,
+   "offset": 222823660,
+   "cost": -0.002203750610351385
+  },
+  {
+   "tensor": "model.decoder.embed_positions.weight",
+   "index": 118357,
+   "value": 0.13525390625,
+   "offset": 259090,
+   "cost": -0.002783203124999911
+  },
+  {
+   "tensor": "model.decoder.embed_tokens.weight",
+   "index": 2026,
+   "value": 0.320556640625,
+   "offset": 3175228,
+   "cost": -0.00339775085449201
+  },
+  {
+   "tensor": "model.decoder.embed_tokens.weight",
+   "index": 2136,
+   "value": 0.220947265625,
+   "offset": 3175448,
+   "cost": -0.0036334991455078125
+  },
+  {
+   "tensor": "model.decoder.embed_tokens.weight",
+   "index": 1760,
+   "value": -0.05242919921875,
+   "offset": 3174696,
+   "cost": -0.004359817504882901
+  },
+  {
+   "tensor": "model.decoder.embed_tokens.weight",
+   "index": 1881,
+   "value": 0.1343994140625,
+   "offset": 3174938,
+   "cost": -0.004762268066406339
+  }
+ ]
+}
